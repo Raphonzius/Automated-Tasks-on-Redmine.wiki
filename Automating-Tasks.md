@@ -52,6 +52,8 @@
             
          3. This Script sends a **[POST]** request to the Redmine API using cURL to create a new issue with the specified data from a JSON file located at `$temp_payload` (a copy of the original payload which will be used as a template). The `X-Redmine-API-Key` header authenticates the request.
          
+         > I have already enhanced the functionality of that script. However, since the IMP was recommended by my Senior Developer, I felt it would be inappropriate to publish his code here.
+
       4. Create the Payload
          > As mentioned the Payload will act as an Entity, which will be a template of the data transferred.
          
