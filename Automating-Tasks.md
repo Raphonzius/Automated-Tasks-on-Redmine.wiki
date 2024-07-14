@@ -2,7 +2,7 @@
 
 ## Requirements
 
-1. Basic Linux Knowlage
+1. Basic Linux knowledge
    1. Creation of Shell Scripts
    2. Cron Scheduler
    3. Understanding of using the cURL (Client URL)
